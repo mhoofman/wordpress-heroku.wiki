@@ -30,7 +30,7 @@ Once this is done you will see it and you will be able to download the dump from
 Capturing... done
 Storing... done
 
-YOURAPP-folder$ curl -o latest.dump `heroku pgbackups:url`
+YOURAPP-folder$ curl -o latest.dump `heroku pgbackups:url -a YOURAPP`
 ```
 
 This file is a compressed pg_dump file, which we can now import to our local db:
