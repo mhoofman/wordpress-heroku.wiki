@@ -11,4 +11,4 @@ GRANT ALL PRIVILEGES ON DATABASE wordpress to wordpress;
 * Open /Applications/MAMP/Library/bin/envvars and add `export DATABASE_URL="postgres://wordpress:wordpress@localhost:5432/wordpress"`
 * Start MAMP and open http://localhost/wp-admin/ in a browser.
 
-**Make sure to add this folder to the htaccess folder within MAMP. Otherwise it will not run locally.**
+**Make sure to add this folder to the htdocs folder within MAMP. Otherwise it will not run locally.**
