@@ -1,4 +1,6 @@
+* [Install LAMP](https://help.ubuntu.com/community/ApacheMySQLPHP) (if not already done)
 * Install Postgres according to your package manager or from source
+* Make sure the PHP plugin for postgresql is installed using `# apt-get install php5-pgsql` or the equivalent for your package manager
 * Execute the following commands in psql interactive shell...
 
 ```
@@ -19,3 +21,5 @@ else
 ```
 
 * (Re)start Apache, and open http://localhost/wp-admin in a browser.
+
+* For people new to Apache, run `sudo ln -s /full/path/to/wordpress-heroku/ /var/www/wordpress`.  This is a workaround to avoid poking around that much in Apache's configs.  To access the blog locally go to http://localhost/wordpress/ 
