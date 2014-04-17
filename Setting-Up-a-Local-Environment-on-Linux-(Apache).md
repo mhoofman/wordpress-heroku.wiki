@@ -22,4 +22,10 @@ else
 
 * (Re)start Apache, and open http://localhost/wp-admin in a browser.
 
-* For people new to Apache, run `sudo ln -s /full/path/to/wordpress-heroku/ /var/www/wordpress`.  This is a workaround to avoid poking around that much in Apache's configs.  To access the blog locally go to http://localhost/wordpress/ 
+* For people new to Apache and want to avoid doing a lot of poking around in Apache's configs, create a sh script that looks like the following in your git repo:
+```
+#! /bin/sh
+cp -r * /var/www
+chmod a+rwx -R /var/www
+``
+This will copy all of the files to the default web directory and add the correct permissions to the files.  Make sure to run the script with sudo.
