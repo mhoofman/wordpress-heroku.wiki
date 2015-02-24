@@ -1,4 +1,4 @@
-[WP Read-Only](http://wordpress.org/extend/plugins/wpro/) plugin is included in the repository allowing the use of [S3](http://aws.amazon.com/s3/) for media uploads.
+Use [Amazon S3 and Cloudfront](https://wordpress.org/plugins/amazon-s3-and-cloudfront/).
 
-1. Activate the plugin under 'Plugins', if not already activated.
-2. Input your Amazon S3 credentials in 'Settings'->'WPRO Settings'.
+TODO
+- Add more detail.
