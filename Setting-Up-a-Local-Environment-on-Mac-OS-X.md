@@ -8,13 +8,13 @@ CREATE USER wordpress WITH PASSWORD 'wordpress';
 GRANT ALL PRIVILEGES ON DATABASE wordpress to wordpress;
 ```
 
-* In wp-config.php, make sure the end of this line:
+* In wp-config.php, edit as follows:
 
 ```
 $db = parse_url($_ENV["DATABASE_URL"] ? $_ENV["DATABASE_URL"] : "postgres://wordpress:wordpress@localhost:5432/wordpress");
 ```
 
-matches the database and user that you just created.
+make sure it matches the database and user that you just created.
 
 * Start MAMP and open http://localhost/wp-admin/ in a browser.
 
