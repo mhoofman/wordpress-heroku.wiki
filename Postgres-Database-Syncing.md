@@ -17,8 +17,7 @@ To import and export Postgres we use the tool pg_dump and herokus pgbackups func
 
 ```
 $ cd YOURAPP-folder/
-YOURAPP-folder$ sudo heroku pgbackups:capture -a YOURAPP --expire
-[sudo] password for startup: 
+YOURAPP-folder$ heroku pg:backups capture -a YOURAPP
 
 HEROKU_POSTGRESQL_BLUE_URL (DATABASE_URL)  ----backup--->  b003
 
@@ -30,7 +29,7 @@ Once this is done you will see it and you will be able to download the dump from
 Capturing... done
 Storing... done
 
-YOURAPP-folder$ curl -o latest.dump `heroku pgbackups:url -a YOURAPP`
+YOURAPP-folder$ curl -o latest.dump `heroku pg:backups public-url -q -a YOURAPP`
 ```
 
 This file is a compressed pg_dump file, which we can now import to our local db:
