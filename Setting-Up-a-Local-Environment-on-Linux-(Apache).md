@@ -27,5 +27,5 @@ else
 #! /bin/sh
 cp -r * /var/www
 chmod a+rwx -R /var/www
-``
+```
 This will copy all of the files to the default web directory and add the correct permissions to the files.  Make sure to run the script with sudo.
